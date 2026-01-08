@@ -1,0 +1,1 @@
+A small Express + EJS web app that lets users register/login and share anonymous "secrets" stored in a database. It’s intended as a learning project to demonstrate authentication, session handling, templated views, and basic CRUD with a persistent store.
